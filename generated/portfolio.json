@@ -1,19 +1,24 @@
 {
-  "generatedAt": "2026-12-05T13:31:04Z",
+  "generatedAt": "2026-12-06T13:44:32Z",
   "contributions": {
-    "commits": 4373,
+    "commits": 4376,
     "prs": 268,
     "issues": 322,
     "reviews": 5,
     "repos": 27
   },
   "stars": 113,
-  "linesChanged": 5293446,
+  "linesChanged": 5294224,
   "repoCount": 45,
   "languages": [
     {
+      "name": "Assembly",
+      "size": 72,
+      "color": "#6E4C13"
+    },
+    {
       "name": "C",
-      "size": 17926,
+      "size": 20533,
       "color": "#555555"
     },
     {
@@ -68,7 +73,7 @@
     },
     {
       "name": "Makefile",
-      "size": 2603,
+      "size": 234411,
       "color": "#427819"
     },
     {
@@ -88,7 +93,7 @@
     },
     {
       "name": "Python",
-      "size": 10007209,
+      "size": 10020090,
       "color": "#3572A5"
     },
     {
@@ -103,7 +108,7 @@
     },
     {
       "name": "Shell",
-      "size": 121129,
+      "size": 121906,
       "color": "#89e051"
     },
     {
