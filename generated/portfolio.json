@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T21:06:22Z",
+  "generatedAt": "2026-12-12T19:52:56Z",
   "contributions": {
-    "commits": 4520,
-    "prs": 269,
-    "issues": 336,
+    "commits": 4538,
+    "prs": 270,
+    "issues": 343,
     "reviews": 5,
     "repos": 28
   },
   "stars": 132,
-  "linesChanged": 5328338,
+  "linesChanged": 5331285,
   "repoCount": 46,
   "languages": [
     {
@@ -98,7 +98,7 @@
     },
     {
       "name": "SCSS",
-      "size": 1392,
+      "size": 13636,
       "color": "#c6538c"
     },
     {
@@ -128,7 +128,7 @@
     },
     {
       "name": "TypeScript",
-      "size": 3653217,
+      "size": 3691111,
       "color": "#3178c6"
     },
     {
@@ -169,28 +169,28 @@
       "stars": 2
     },
     {
-      "name": "DaVinciBot/DocVB",
-      "stars": 1
+      "name": "aust-1/.github",
+      "stars": 2
     },
     {
       "name": "aust-1/LivInParis",
       "stars": 3
     },
     {
-      "name": "aust-1/.github",
-      "stars": 2
+      "name": "DaVinciBot/Component-Lib",
+      "stars": 1
     },
     {
-      "name": "DaVinciBot/Component-Lib",
+      "name": "DaVinciBot/helloasso-webhooks",
+      "stars": 1
+    },
+    {
+      "name": "DaVinciBot/DocVB",
       "stars": 1
     },
     {
       "name": "DaVinciBot/formation",
       "stars": 2
-    },
-    {
-      "name": "DaVinciBot/helloasso-webhooks",
-      "stars": 1
     },
     {
       "name": "aust-1/vps-strasbourg-opt",
@@ -201,11 +201,15 @@
       "stars": 1
     },
     {
+      "name": "aust-1/portfolio",
+      "stars": 2
+    },
+    {
       "name": "DaVinciBot/shared-workflows",
       "stars": 2
     },
     {
-      "name": "aust-1/github-stats",
+      "name": "aust-1/lectures-notes",
       "stars": 2
     },
     {
@@ -225,11 +229,11 @@
       "stars": 5
     },
     {
-      "name": "aust-1/Alterdune",
+      "name": "aust-1/KarateRendu",
       "stars": 2
     },
     {
-      "name": "aust-1/KarateRendu",
+      "name": "aust-1/Alterdune",
       "stars": 2
     },
     {
@@ -241,11 +245,7 @@
       "stars": 2
     },
     {
-      "name": "aust-1/CoreWatcher",
-      "stars": 2
-    },
-    {
-      "name": "aust-1/lectures-notes",
+      "name": "aust-1/github-stats",
       "stars": 2
     },
     {
@@ -253,7 +253,7 @@
       "stars": 2
     },
     {
-      "name": "aust-1/portfolio",
+      "name": "aust-1/CoreWatcher",
       "stars": 2
     },
     {
