@@ -134,19 +134,19 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3572A5; 
-  width: 42.374%;
+  width: 42.367%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 15.723%;
+  width: 15.729%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 14.359%;
+  width: 14.356%;
 " class="progress-item"></span><span style="
   background-color: #ff3e00; 
-  width: 14.022%;
+  width: 14.023%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 2.774%;
+  width: 2.773%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
   width: 2.714%;
@@ -161,13 +161,13 @@ div.ellipsis {
   width: 1.072%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
-  width: 0.987%;
+  width: 0.989%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
   width: 0.854%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.587%;
+  width: 0.586%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
   width: 0.498%;
@@ -181,11 +181,11 @@ div.ellipsis {
   background-color: #4F5D95; 
   width: 0.183%;
 " class="progress-item"></span><span style="
-  background-color: #3D6117; 
+  background-color: #384d54; 
   width: 0.143%;
 " class="progress-item"></span><span style="
-  background-color: #384d54; 
-  width: 0.141%;
+  background-color: #3D6117; 
+  width: 0.143%;
 " class="progress-item"></span><span style="
   background-color: #438eff; 
   width: 0.101%;
@@ -249,7 +249,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">15.72%</span>
+  <span class="percent">15.73%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -479,22 +479,6 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
-      style="fill: #3D6117;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">TeX</span>
-  <span class="percent">0.14%</span>
-</li>
-<li style="animation-delay: 2700ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
       style="fill: #384d54;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -505,6 +489,22 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Dockerfile</span>
+  <span class="percent">0.14%</span>
+</li>
+<li style="animation-delay: 2700ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #3D6117;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">TeX</span>
   <span class="percent">0.14%</span>
 </li>
 <li style="animation-delay: 2850ms;">

@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T11:44:50Z",
+  "generatedAt": "2026-12-25T11:40:29Z",
   "contributions": {
-    "commits": 4584,
-    "prs": 327,
+    "commits": 4641,
+    "prs": 338,
     "issues": 465,
     "reviews": 5,
     "repos": 29
   },
   "stars": 133,
-  "linesChanged": 5338658,
+  "linesChanged": 5341118,
   "repoCount": 47,
   "languages": [
     {
@@ -43,7 +43,7 @@
     },
     {
       "name": "Dockerfile",
-      "size": 33429,
+      "size": 33922,
       "color": "#384d54"
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "name": "Makefile",
-      "size": 234411,
+      "size": 234980,
       "color": "#427819"
     },
     {
@@ -93,7 +93,7 @@
     },
     {
       "name": "Python",
-      "size": 10063400,
+      "size": 10063443,
       "color": "#3572A5"
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "name": "Svelte",
-      "size": 3330051,
+      "size": 3330877,
       "color": "#ff3e00"
     },
     {
@@ -128,7 +128,7 @@
     },
     {
       "name": "TypeScript",
-      "size": 3734048,
+      "size": 3736065,
       "color": "#3178c6"
     },
     {
@@ -149,28 +149,28 @@
   ],
   "repositories": [
     {
-      "name": "DaVinciBot/CoupeDeRobotique",
-      "stars": 20
-    },
-    {
       "name": "aust-1/sudoku_solver",
       "stars": 5
-    },
-    {
-      "name": "aust-1/.github",
-      "stars": 2
     },
     {
       "name": "DaVinciBot/cash",
       "stars": 5
     },
     {
-      "name": "aust-1/portfolio",
+      "name": "DaVinciBot/CoupeDeRobotique",
+      "stars": 20
+    },
+    {
+      "name": "DaVinciBot/shared-workflows",
       "stars": 2
     },
     {
       "name": "DaVinciBot/helloasso-webhooks",
       "stars": 1
+    },
+    {
+      "name": "DaVinciBot/formation",
+      "stars": 2
     },
     {
       "name": "DaVinciBot/DocVB",
@@ -181,7 +181,15 @@
       "stars": 2
     },
     {
+      "name": "aust-1/.github",
+      "stars": 2
+    },
+    {
       "name": "aust-1/lectures-notes",
+      "stars": 2
+    },
+    {
+      "name": "aust-1/portfolio",
       "stars": 2
     },
     {
@@ -189,8 +197,8 @@
       "stars": 1
     },
     {
-      "name": "DaVinciBot/formation",
-      "stars": 2
+      "name": "DaVinciBot/roberto",
+      "stars": 1
     },
     {
       "name": "aust-1/vps-strasbourg-opt",
@@ -213,15 +221,11 @@
       "stars": 3
     },
     {
-      "name": "aust-1/TaskBoard-widget",
-      "stars": 2
-    },
-    {
-      "name": "aust-1/Alterdune",
-      "stars": 2
-    },
-    {
       "name": "aust-1/seterra-parisian-metro",
+      "stars": 2
+    },
+    {
+      "name": "aust-1/TaskBoard-widget",
       "stars": 2
     },
     {
@@ -233,14 +237,6 @@
       "stars": 2
     },
     {
-      "name": "aust-1/OOR",
-      "stars": 2
-    },
-    {
-      "name": "DaVinciBot/shared-workflows",
-      "stars": 2
-    },
-    {
       "name": "aust-1/KarateRendu",
       "stars": 2
     },
@@ -249,11 +245,23 @@
       "stars": 2
     },
     {
+      "name": "aust-1/Alterdune",
+      "stars": 2
+    },
+    {
+      "name": "aust-1/OOR",
+      "stars": 2
+    },
+    {
       "name": "aust-1/github-stats",
       "stars": 2
     },
     {
-      "name": "DaVinciBot/roberto",
+      "name": "DaVinciBot/Component-Lib",
+      "stars": 1
+    },
+    {
+      "name": "aust-1/phishing-url-detection",
       "stars": 1
     },
     {
@@ -261,15 +269,7 @@
       "stars": 1
     },
     {
-      "name": "DaVinciBot/Component-Lib",
-      "stars": 1
-    },
-    {
       "name": "aust-1/journal",
-      "stars": 1
-    },
-    {
-      "name": "aust-1/phishing-url-detection",
       "stars": 1
     },
     {
