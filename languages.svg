@@ -134,28 +134,28 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3572A5; 
-  width: 41.730%;
+  width: 41.726%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 16.663%;
+  width: 16.662%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 14.141%;
+  width: 14.139%;
 " class="progress-item"></span><span style="
   background-color: #ff3e00; 
-  width: 13.892%;
+  width: 13.891%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
   width: 2.894%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 2.748%;
+  width: 2.747%;
 " class="progress-item"></span><span style="
   background-color: #41b883; 
   width: 1.272%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 1.220%;
+  width: 1.219%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
   width: 1.056%;
@@ -167,7 +167,7 @@ div.ellipsis {
   width: 0.841%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.578%;
+  width: 0.585%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
   width: 0.491%;
@@ -182,10 +182,10 @@ div.ellipsis {
   width: 0.181%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
-  width: 0.155%;
+  width: 0.156%;
 " class="progress-item"></span><span style="
   background-color: #3D6117; 
-  width: 0.141%;
+  width: 0.140%;
 " class="progress-item"></span><span style="
   background-color: #438eff; 
   width: 0.100%;
@@ -489,7 +489,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Dockerfile</span>
-  <span class="percent">0.15%</span>
+  <span class="percent">0.16%</span>
 </li>
 <li style="animation-delay: 2700ms;">
   <svg 
