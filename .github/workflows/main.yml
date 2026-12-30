@@ -3,7 +3,7 @@ name: Generate Stats Images
 on:
   push:
     branches:
-      - master
+      - main
   schedule:
     - cron: "28 4 * * *"
   workflow_dispatch:
