@@ -3,7 +3,7 @@ name: Generate Stats Images
 on:
   push:
     branches:
-      - master
+      - main
   schedule:
     - cron: "28 4 * * *"
   workflow_dispatch:
@@ -83,7 +83,7 @@ jobs:
           rm -f "$FULL"
 
       # La branche generated ne contient que les sorties : elle est remplie depuis un
-      # worktree séparé, sans rien copier du dossier de travail de master.
+      # worktree séparé, sans rien copier du dossier de travail de main.
       - name: Publish to the generated branch
         env:
           OUTPUT_DIR: ${{ runner.temp }}/output
@@ -114,7 +114,7 @@ jobs:
           # github-stats : fichiers générés
 
           Cette branche est écrite chaque jour par le workflow « Generate Stats Images »
-          de [`master`](https://github.com/aust-1/github-stats/tree/master), qui contient le code
+          de [`main`](https://github.com/aust-1/github-stats/tree/main), qui contient le code
           et la documentation. Ne pas la modifier à la main.
 
           | Fichier | Contenu |
